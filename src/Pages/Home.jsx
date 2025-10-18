@@ -138,7 +138,7 @@ const Home = () => {
               <div className="relative">
                 <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10">
                   <img
-                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500"
+                    src="shiblu2.jpeg"
                     alt="Mrithunjoy Das Shiblu"
                     className="w-full h-full object-cover"
                   />
